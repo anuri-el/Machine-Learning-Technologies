@@ -1,0 +1,178 @@
+{
+  "model_version": "gbr-house-prices-v1",
+  "task": "regression",
+  "target": "SalePrice",
+  "currency": "USD",
+  "features": [
+    "MSSubClass",
+    "LotArea",
+    "OverallQual",
+    "YearBuilt",
+    "GrLivArea",
+    "TotalBsmtSF",
+    "GarageCars",
+    "LotFrontage",
+    "MasVnrArea",
+    "Neighborhood",
+    "ExterQual",
+    "KitchenQual",
+    "BsmtQual",
+    "CentralAir",
+    "HouseStyle"
+  ],
+  "numeric": [
+    "LotArea",
+    "OverallQual",
+    "YearBuilt",
+    "GrLivArea",
+    "TotalBsmtSF",
+    "GarageCars",
+    "LotFrontage",
+    "MasVnrArea"
+  ],
+  "categorical": [
+    "MSSubClass",
+    "Neighborhood",
+    "ExterQual",
+    "KitchenQual",
+    "BsmtQual",
+    "CentralAir",
+    "HouseStyle"
+  ],
+  "categories": {
+    "MSSubClass": [
+      "120",
+      "160",
+      "180",
+      "190",
+      "20",
+      "30",
+      "40",
+      "45",
+      "50",
+      "60",
+      "70",
+      "75",
+      "80",
+      "85",
+      "90"
+    ],
+    "Neighborhood": [
+      "Blmngtn",
+      "Blueste",
+      "BrDale",
+      "BrkSide",
+      "ClearCr",
+      "CollgCr",
+      "Crawfor",
+      "Edwards",
+      "Gilbert",
+      "IDOTRR",
+      "MeadowV",
+      "Mitchel",
+      "NAmes",
+      "NPkVill",
+      "NWAmes",
+      "NoRidge",
+      "NridgHt",
+      "OldTown",
+      "SWISU",
+      "Sawyer",
+      "SawyerW",
+      "Somerst",
+      "StoneBr",
+      "Timber",
+      "Veenker"
+    ],
+    "ExterQual": [
+      "Ex",
+      "Fa",
+      "Gd",
+      "TA"
+    ],
+    "KitchenQual": [
+      "Ex",
+      "Fa",
+      "Gd",
+      "TA"
+    ],
+    "BsmtQual": [
+      "Ex",
+      "Fa",
+      "Gd",
+      "TA"
+    ],
+    "CentralAir": [
+      "N",
+      "Y"
+    ],
+    "HouseStyle": [
+      "1.5Fin",
+      "1.5Unf",
+      "1Story",
+      "2.5Fin",
+      "2.5Unf",
+      "2Story",
+      "SFoyer",
+      "SLvl"
+    ]
+  },
+  "train_ranges": {
+    "LotArea": [
+      1300.0,
+      215245.0
+    ],
+    "OverallQual": [
+      1.0,
+      10.0
+    ],
+    "YearBuilt": [
+      1872.0,
+      2010.0
+    ],
+    "GrLivArea": [
+      334.0,
+      5642.0
+    ],
+    "TotalBsmtSF": [
+      0.0,
+      6110.0
+    ],
+    "GarageCars": [
+      0.0,
+      4.0
+    ],
+    "LotFrontage": [
+      21.0,
+      313.0
+    ],
+    "MasVnrArea": [
+      0.0,
+      1378.0
+    ]
+  },
+  "test_metrics": {
+    "RMSE": 27688.921304659503,
+    "MAE": 17297.964547803862,
+    "R2": 0.900046446225814
+  },
+  "data_source": "house-prices-advanced-regression-techniques/train.csv",
+  "sklearn_version": "1.9.0",
+  "example": {
+    "MSSubClass": 20,
+    "LotArea": 8400.0,
+    "OverallQual": 5,
+    "YearBuilt": 1957,
+    "GrLivArea": 1314.0,
+    "TotalBsmtSF": 1314.0,
+    "GarageCars": 1,
+    "LotFrontage": 70.0,
+    "MasVnrArea": 0.0,
+    "Neighborhood": "NAmes",
+    "ExterQual": "TA",
+    "KitchenQual": "TA",
+    "BsmtQual": "TA",
+    "CentralAir": "Y",
+    "HouseStyle": "1Story"
+  }
+}
